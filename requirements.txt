@@ -1,0 +1,24 @@
+# Web Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+
+# Database
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Background Tasks
+celery==5.3.6
+redis==5.0.1
+
+# Validation & Utils
+pydantic==2.6.1
+pydantic-settings==2.1.0
+python-multipart==0.0.9
+
+# Rate Limiting (simple in-memory, can swap for Redis)
+cachetools==5.3.2
+
+# HTTP Client for vendors
+httpx==0.26.0

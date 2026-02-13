@@ -46,7 +46,7 @@ class Notification(Base):
 
 
 class DeliveryAttempt(Base):
-    """Individual delivery attempt for audit trail and retry tracking."""
+    """Individual delivery for email and sms attempt for audit trail and retry tracking."""
 
     __tablename__ = "delivery_attempts"
 
